@@ -53,7 +53,7 @@ SemaphoreOS monitors a company's routers, switches, servers, printers and websit
 
 ## Video
 
-The three products in just over a minute: [English](https://youtu.be/PyNYbRuz5SI) · [Français](https://youtu.be/8MxS5rEoIz0)
+The three products in just over a minute: [English](https://youtu.be/5HOBZj02eJA) · [Français](https://youtu.be/AJpYetCrRjo)
 
 ## Transparency about AI
 

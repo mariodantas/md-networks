@@ -53,7 +53,7 @@ SemaphoreOS surveille les routeurs, commutateurs, serveurs, imprimantes et sites
 
 ## Vidéo
 
-Les trois produits en un peu plus d'une minute : [Français](https://youtu.be/8MxS5rEoIz0) · [English](https://youtu.be/PyNYbRuz5SI)
+Les trois produits en un peu plus d'une minute : [Français](https://youtu.be/AJpYetCrRjo) · [English](https://youtu.be/5HOBZj02eJA)
 
 ## Transparence sur l'IA
 
